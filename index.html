@@ -16,6 +16,11 @@ a{color:#963434}a:hover{color:#262626}
 @keyframes fuwa{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
 .fuwa{animation:fuwa 3.6s ease-in-out infinite;transform-origin:50% 90%}
 .sp-br{display:none}
+.hang li{padding-left:1em;text-indent:-1em}
+.box-li li+li{margin-top:14px}
+@media (max-width: 420px){.box-li{font-size:14.5px !important;letter-spacing:0.02em}}
+.lead-h{font-size:min(34px, calc((100vw - 48px) / 16.5))}
+@media (max-width: 520px){.lead-h{font-size:min(34px, calc((100vw - 48px) / 9))}}
 @media (max-width: 520px){.bar-dog{width:52px !important}.bar-txt{font-size:12px !important;letter-spacing:0.02em !important}.bar-btn{margin-left:6px !important;padding:0 14px !important;font-size:13px !important;letter-spacing:0.04em !important}}
 @keyframes pflip{0%{opacity:0;transform:rotateX(-90deg)}60%{opacity:1;transform:rotateX(12deg)}100%{opacity:1;transform:rotateX(0)}}
 .pf{display:inline-block;opacity:0;transform-origin:50% 0;animation:var(--pf, none) 0.45s ease-out both}
@@ -63,38 +68,45 @@ a{color:#963434}a:hover{color:#262626}
   </section>
 
   <section style="padding: 88px 24px 120px; display: flex; justify-content: center">
-    <div data-ref="introRef" data-b-style="max-width: 560px; width: 100%; text-align: center; font-size: 16px; display: flex; flex-direction: column; gap: 40px; --fi: {{introFi}}">
-      <p class="fi" style="animation-delay: 0.00s; margin: 0">今年も残すところあとわずか。<br>2027年はどんな年になるんだろう。</p>
-      <p class="fi" style="animation-delay: 0.35s; margin: 0">どんなことに挑戦しようか。<br>私にはどんな可能性があるんだろう。</p>
-      <p class="fi" style="animation-delay: 0.70s; margin: 0">そんなことを考えるだけで<br>ちょっとワクワクするこの季節。</p>
-      <p class="fi" style="animation-delay: 1.05s; margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 22px; line-height: 2">せっかくなら一緒に<br>2027年を企んでみませんか？</p>
+    <div data-ref="introRef" data-b-style="max-width: 560px; width: 100%; text-align: center; font-size: 16px; display: flex; flex-direction: column; gap: 60px; align-items: center; word-break: keep-all; overflow-wrap: anywhere; --fi: {{introFi}}">
+      <p style="animation-delay: 0.00s; margin: 0 0 8px; font-family: 'Klee One', serif; font-weight: 600; line-height: 1.9; letter-spacing: 0.06em; color: #963434; white-space: nowrap" class="fi lead-h">もういい加減<br>もっと世の中に<br class="sp-br">見つかりますよ</p>
+      <span class="fi" style="animation-delay: 0.30s; width: 1px; height: 56px; background: #B0996A"></span>
+      <p class="fi" style="animation-delay: 0.50s; margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 22px; line-height: 2">2027年、何で稼ごうか。</p>
+      <p class="fi" style="animation-delay: 0.75s; margin: 0">今の商品、値段を変える？<br>売り方を変える？</p>
+      <p class="fi" style="animation-delay: 1.00s; margin: 0">これから始めるなら<br>そもそも何が売れる？</p>
+      <span class="fi" style="animation-delay: 1.20s; width: 8px; height: 8px; border-radius: 999px; background: #B0996A"></span>
+      <p class="fi" style="animation-delay: 1.35s; margin: 0">末広がりセッションでは<br>成金四柱推命を使って<br>あなたの星と2027年の運気を読み解きます。</p>
+      <p class="fi" style="animation-delay: 1.60s; margin: 0">今の商品や発信<br>これまでの経験も踏まえて<br>何を商品にするとよさそうか<br>誰に、どう届けると魅力が伝わりそうか。</p>
+      <p class="fi" style="animation-delay: 1.85s; margin: 0">その理由まで<br class="sp-br">具体的にお伝えする60分です。</p>
+      <p class="fi" style="animation-delay: 2.10s; margin: 8px 0 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 22px; line-height: 2">さあ、一緒に<br>2027年を企みましょう。</p>
     </div>
   </section>
 
   <section style="padding: 120px 24px; background: #963434; color: #F2EEE6; display: flex; justify-content: center">
     <div style="max-width: 560px; width: 100%; text-align: center; font-size: 16px; display: flex; flex-direction: column; gap: 40px; align-items: center">
       <img data-ref="photoRef" src="images/photo2.jpg" alt="さとくみ" data-b-style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 60% 40%; border-radius: 16px; display: block; margin-bottom: 16px; transition: opacity 1.4s ease-out, transform 1.4s cubic-bezier(0.22, 1, 0.36, 1); {{photoAnim}}">
-      <p style="margin: 0">成金四柱推命で読み解く<br>あなたの運気と生まれ持った才能。</p>
-      <p style="margin: 0">そして<br>今までたくさんの方のビジネスを見てきた<br>私だからこそ見つけられる<br>あなたの魅力や可能性。</p>
+      <p style="margin: 0">同じ星を持っていても<br>その活かし方は人によって違います。</p>
+      <p style="margin: 0">星を見て<br>今の仕事や<br>これまでやってきたことを聞くと</p>
+      <p style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; line-height: 2">「その才能、<br>こういう仕事で使ったら面白そう」</p>
+      <p style="margin: 0">って、具体的な案が浮かぶんです。</p>
       <span style="width: 8px; height: 8px; border-radius: 999px; background: #B0996A"></span>
-      <p style="margin: 0">その両方を使って<br>あなたの2027年のビジネスを<br>一緒に考えていく<span style="font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px">特別な60分</span>です。</p>
+      <p style="margin: 0">たとえば年柱に「沐浴」があった<br>あるクライアントさんには<br>こんなことをお伝えしました。</p>
     </div>
   </section>
 
   <section style="padding: 136px 24px 128px; display: flex; justify-content: center">
     <div data-ref="storyRef" data-b-style="max-width: 560px; width: 100%; text-align: center; font-size: 16px; display: flex; flex-direction: column; gap: 48px; align-items: center; word-break: keep-all; overflow-wrap: anywhere; --fi: {{storyFi}}">
-      <p class="fi" style="animation-delay: 0.00s; margin: 0">才能も運気も、<br>知ってるだけじゃ、なかなか動けない。</p>
       <div class="fi" style="animation-delay: 0.45s; width: 100%; box-sizing: border-box; padding: 44px 8px; border-top: 1px solid rgba(176,153,106,0.6); border-bottom: 1px solid rgba(176,153,106,0.6)">
         <p style="margin: 0; display: inline-block; text-align: left; font-family: 'Klee One', serif; font-weight: 600; font-size: clamp(19px, 4.8vw, 22px); line-height: 2.1; letter-spacing: 0.04em; color: #963434">「あなたは年柱の星が<wbr>沐浴だから、<span style="display: block; padding-left: 1em">もっと沢山の人と<wbr>一緒にやる講座とかが良いよ」</span></p>
       </div>
-      <p class="fi" style="animation-delay: 0.90s; margin: 0">そう伝えたクライアントさんは、<br>そのあと講座を募集して<br><span style="font-weight: 500; background: linear-gradient(transparent 68%, rgba(176,153,106,0.32) 68%); padding: 0 2px">当時の最高月商200万円</span>を叩き出しました。</p>
+      <p class="fi" style="animation-delay: 0.90s; margin: 0">そう伝えたクライアントさんは<br>そのあと講座を募集して<br><span style="font-weight: 500; background: linear-gradient(transparent 68%, rgba(176,153,106,0.32) 68%); padding: 0 2px">当時の最高月商200万円</span>を叩き出しました。</p>
       <span class="fi" style="animation-delay: 1.20s; width: 8px; height: 8px; border-radius: 999px; background: #B0996A"></span>
-      <p class="fi" style="animation-delay: 1.40s; margin: 0">星を知ることじゃなくて、<br>星を「どう使うか」が決まった瞬間に、<br>人は動き出す。</p>
-      <p class="fi" style="animation-delay: 1.80s; margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; line-height: 2.1">その「使い方」まで<wbr>一緒に決めるのが、<br><span style="color: #963434">末広がりセッション</span>です。</p>
+      <p class="fi" style="animation-delay: 1.40s; margin: 0">星を知ることじゃなくて<br>星を「どう使うか」が決まった瞬間に、<br>人は動き出す。</p>
+      <p class="fi" style="animation-delay: 1.80s; margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-size: 20px; line-height: 2.1">その「使い方」まで<wbr>一緒に決めるのが<br><span style="color: #963434">末広がりセッション</span>です。</p>
     </div>
   </section>
 
-  <section style="padding: 120px clamp(40px, 10vw, 96px); display: flex; justify-content: center">
+  <section style="padding: 120px clamp(24px, 6vw, 96px); display: flex; justify-content: center">
     <div style="max-width: 600px; width: 100%; display: flex; flex-direction: column; gap: 72px">
       <div style="display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center">
         <p style="margin: 0; font-size: 14px; letter-spacing: 0.3em; color: rgba(38,38,38,0.7)">60分のセッションで、どちらも。</p>
@@ -105,12 +117,10 @@ a{color:#963434}a:hover{color:#262626}
       <div style="display: flex; flex-direction: column; gap: 28px">
         <div style="display: flex; align-items: center; gap: 14px"><svg data-ref="mini1Ref" viewBox="0 0 600 320" aria-hidden="true" data-b-style="width: 52px; height: auto; display: block; overflow: visible; --an: {{mini1An}}"><path d="M278.0 299.6L20.1 294.6A280 280 0 0 1 29.9 226.3L278.8 294.2Z" fill="#963434" class="fan-seg-mini" style="--r: 0.00deg; animation-delay: 0.10s"/><path d="M279.0 293.4L32.9 216.0A280 280 0 0 1 61.6 153.2L281.3 288.5Z" fill="#963434" class="fan-seg-mini" style="--r: -16.36deg; animation-delay: 0.18s"/><path d="M281.7 287.8L67.4 144.1A280 280 0 0 1 112.6 91.9L285.3 283.7Z" fill="#963434" class="fan-seg-mini" style="--r: -32.73deg; animation-delay: 0.26s"/><path d="M285.9 283.1L120.7 84.9A280 280 0 0 1 178.8 47.6L290.5 280.2Z" fill="#963434" class="fan-seg-mini" style="--r: -49.09deg; animation-delay: 0.34s"/><path d="M291.2 279.8L188.6 43.1A280 280 0 0 1 254.8 23.7L296.5 278.3Z" fill="#963434" class="fan-seg-mini" style="--r: -65.45deg; animation-delay: 0.42s"/><path d="M297.3 278.2L265.5 22.1A280 280 0 0 1 334.5 22.1L302.7 278.2Z" fill="#963434" class="fan-seg-mini" style="--r: -81.82deg; animation-delay: 0.50s"/><path d="M303.5 278.3L345.2 23.7A280 280 0 0 1 411.4 43.1L308.8 279.8Z" fill="#963434" class="fan-seg-mini" style="--r: -98.18deg; animation-delay: 0.58s"/><path d="M309.5 280.2L421.2 47.6A280 280 0 0 1 479.3 84.9L314.1 283.1Z" fill="#963434" class="fan-seg-mini" style="--r: -114.55deg; animation-delay: 0.66s"/><path d="M314.7 283.7L487.4 91.9A280 280 0 0 1 532.6 144.1L318.3 287.8Z" fill="#963434" class="fan-seg-mini" style="--r: -130.91deg; animation-delay: 0.74s"/><path d="M318.7 288.5L538.4 153.2A280 280 0 0 1 567.1 216.0L321.0 293.4Z" fill="#963434" class="fan-seg-mini" style="--r: -147.27deg; animation-delay: 0.82s"/><path d="M321.2 294.2L570.1 226.3A280 280 0 0 1 579.9 294.6L322.0 299.6Z" fill="#963434" class="fan-seg-mini" style="--r: -163.64deg; animation-delay: 0.90s"/><circle cx="300" cy="300" r="16" fill="#B0996A"/></svg><p style="margin: 0; font-size: clamp(17px, 2.2vw, 20px); font-weight: 500; letter-spacing: 0.2em; color: #963434">成金四柱推命</p></div>
         <h2 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 400; font-size: clamp(22px, 3vw, 28px); line-height: 1.7">成金四柱推命で2027年を<br>読み解く</h2>
-        <ul style="margin: 0; padding: 32px 0; list-style: none; border-top: 1px solid rgba(38,38,38,0.2); border-bottom: 1px solid rgba(38,38,38,0.2); font-size: 16px; display: flex; flex-direction: column; gap: 6px">
+        <ul class="hang" style="margin: 0; padding: 32px 0; list-style: none; border-top: 1px solid rgba(38,38,38,0.2); border-bottom: 1px solid rgba(38,38,38,0.2); font-size: 16px; display: flex; flex-direction: column; gap: 6px">
           <li>・2027年はあなたにとってどんな年？</li>
           <li>・どんなことに力を入れると良い？</li>
-          <li>・どんな才能を活かしていくと良い？</li>
-          <li>・2027年、あなたの「成金ポイント」はどの星？</li>
-          <li>・2027年、あなたらしくもっと稼ぐにはどの星を活かすと良い？</li>
+          <li>・もっと稼ぐために活かしたい、あなたの「成金ポイント」はどの星？</li>
         </ul>
         <p style="margin: 0; font-size: 15px; color: rgba(38,38,38,0.8)">運気を知って終わりではなく<br>自分の持っている才能と運気を<br>どうビジネスに活かしていくのかを<br>お伝えしていきます。</p>
       </div>
@@ -119,29 +129,26 @@ a{color:#963434}a:hover{color:#262626}
 
       <div style="display: flex; flex-direction: column; gap: 28px">
         <div style="display: flex; align-items: center; gap: 14px"><svg data-ref="mini2Ref" viewBox="0 0 600 320" aria-hidden="true" data-b-style="width: 52px; height: auto; display: block; overflow: visible; --an: {{mini2An}}"><path d="M278.0 299.6L20.1 294.6A280 280 0 0 1 29.9 226.3L278.8 294.2Z" fill="#963434" class="fan-seg-mini" style="--r: 0.00deg; animation-delay: 0.10s"/><path d="M279.0 293.4L32.9 216.0A280 280 0 0 1 61.6 153.2L281.3 288.5Z" fill="#963434" class="fan-seg-mini" style="--r: -16.36deg; animation-delay: 0.18s"/><path d="M281.7 287.8L67.4 144.1A280 280 0 0 1 112.6 91.9L285.3 283.7Z" fill="#963434" class="fan-seg-mini" style="--r: -32.73deg; animation-delay: 0.26s"/><path d="M285.9 283.1L120.7 84.9A280 280 0 0 1 178.8 47.6L290.5 280.2Z" fill="#963434" class="fan-seg-mini" style="--r: -49.09deg; animation-delay: 0.34s"/><path d="M291.2 279.8L188.6 43.1A280 280 0 0 1 254.8 23.7L296.5 278.3Z" fill="#963434" class="fan-seg-mini" style="--r: -65.45deg; animation-delay: 0.42s"/><path d="M297.3 278.2L265.5 22.1A280 280 0 0 1 334.5 22.1L302.7 278.2Z" fill="#963434" class="fan-seg-mini" style="--r: -81.82deg; animation-delay: 0.50s"/><path d="M303.5 278.3L345.2 23.7A280 280 0 0 1 411.4 43.1L308.8 279.8Z" fill="#963434" class="fan-seg-mini" style="--r: -98.18deg; animation-delay: 0.58s"/><path d="M309.5 280.2L421.2 47.6A280 280 0 0 1 479.3 84.9L314.1 283.1Z" fill="#963434" class="fan-seg-mini" style="--r: -114.55deg; animation-delay: 0.66s"/><path d="M314.7 283.7L487.4 91.9A280 280 0 0 1 532.6 144.1L318.3 287.8Z" fill="#963434" class="fan-seg-mini" style="--r: -130.91deg; animation-delay: 0.74s"/><path d="M318.7 288.5L538.4 153.2A280 280 0 0 1 567.1 216.0L321.0 293.4Z" fill="#963434" class="fan-seg-mini" style="--r: -147.27deg; animation-delay: 0.82s"/><path d="M321.2 294.2L570.1 226.3A280 280 0 0 1 579.9 294.6L322.0 299.6Z" fill="#963434" class="fan-seg-mini" style="--r: -163.64deg; animation-delay: 0.90s"/><circle cx="300" cy="300" r="16" fill="#B0996A"/></svg><p style="margin: 0; font-size: clamp(17px, 2.2vw, 20px); font-weight: 500; letter-spacing: 0.2em; color: #963434">ビジネスコンサル</p></div>
-        <h2 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 400; font-size: clamp(22px, 3vw, 28px); line-height: 1.7">あなたのビジネスの可能性を広げる</h2>
-        <p style="margin: 0; font-size: 15px; color: rgba(38,38,38,0.8)">ここからは<br>お一人おひとりに合わせた<br>ビジネスコンサルティング。</p>
+        <h2 style="margin: 0; font-family: 'Zen Maru Gothic', sans-serif; font-weight: 400; font-size: clamp(22px, 3vw, 28px); line-height: 1.7">何を売るか。どう届けるか。</h2>
+        <p style="margin: 0; font-size: 15px; color: rgba(38,38,38,0.8)">星から読み取った強みをもとに、今の商品やSNS、これまでの経験も見ながら、あなたに合いそうな商品や売り方を提案します。</p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-          <div style="background: #E9E3D6; border-radius: 16px; padding: 36px 32px; display: flex; flex-direction: column; gap: 16px">
-            <p style="margin: 0; font-size: 15px; font-weight: 700">すでにビジネスをしている方には</p>
-            <ul style="margin: 0; padding: 0; list-style: none; font-size: 15px">
-              <li>・商品やサービスの方向性</li>
-              <li>・SNSでの発信や見せ方</li>
-              <li>・世界観や魅力の届け方</li>
-              <li>・自分では気づいていない強み</li>
-              <li>・2027年に挑戦したら面白そうなこと</li>
+          <div style="background: #E9E3D6; border-radius: 16px; padding: 40px clamp(18px, 5vw, 32px); display: flex; flex-direction: column; gap: 28px">
+            <p style="margin: 0; font-size: 15px; font-weight: 700">すでにビジネスをしている方へ</p>
+            <ul class="hang box-li" style="margin: 0; padding: 0; list-style: none; font-size: 15px">
+              <li>・今の商品や価格、どこを見直す？</li>
+              <li>・SNSで、誰に何を伝える？</li>
+              <li>・次に出すなら、<br>どんな商品や企画が合いそう？</li>
             </ul>
             <p style="margin: 0; font-size: 14px; color: rgba(38,38,38,0.78)">実際のSNSや商品なども拝見しながら<br>あなたのビジネスの可能性を<br>一緒に探っていきます。</p>
           </div>
-          <div style="background: #E9E3D6; border-radius: 16px; padding: 36px 32px; display: flex; flex-direction: column; gap: 16px">
-            <p style="margin: 0; font-size: 15px; font-weight: 700">これからビジネスを始めたい方には</p>
-            <ul style="margin: 0; padding: 0; list-style: none; font-size: 15px">
-              <li>・自分の才能を活かしたビジネス</li>
-              <li>・自分だからこそ届けられるもの</li>
-              <li>・どんな商品やサービスが作れそうか</li>
-              <li>・何から始めたら良いのか</li>
+          <div style="background: #E9E3D6; border-radius: 16px; padding: 40px clamp(18px, 5vw, 32px); display: flex; flex-direction: column; gap: 28px">
+            <p style="margin: 0; font-size: 15px; font-weight: 700">これからビジネスを始めたい方へ</p>
+            <ul class="hang box-li" style="margin: 0; padding: 0; list-style: none; font-size: 15px">
+              <li>・これまでの経験や得意なことのうち、<br>何が商品になりそう？</li>
+              <li>・どんな人に、どんなサービスを<br>届けられそう？</li>
+              <li>・売ってみるために、何から<br>始める？</li>
             </ul>
-            <p style="margin: 0; font-size: 14px; color: rgba(38,38,38,0.78)">まだ何をするか決まっていなくても大丈夫。<br>あなたの中にあるものを使って<br>どんな面白いことができそうか<br>一緒に考えていきましょう。</p>
+            <p style="margin: 0; font-size: 14px; color: rgba(38,38,38,0.78)">まだ何をするか<br>決まっていなくても大丈夫。<br>あなたの中にあるものを使って<br>どんな面白いことができそうか<br>一緒に考えていきましょう。</p>
           </div>
         </div>
       </div>
@@ -159,16 +166,13 @@ a{color:#963434}a:hover{color:#262626}
       </div>
       <ul style="margin: 0; padding: 0; list-style: none; font-size: 16px; width: 100%; max-width: 440px; border-top: 1px solid rgba(242,238,230,0.28)">
           <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>2027年こそもっともっと稼ぎたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>自分の価値に見合った価格をつけたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>単発じゃなく継続する商品を作りたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>頑張りすぎずに<br class="sp-br">ちゃんと稼げる形を作りたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>誰かの真似じゃなく<br class="sp-br">自分らしいやり方で売りたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>好きなことも仕事もどっちも取りたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>2027年の運気の波にちゃんと乗りたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>自分の星を知って迷わず動きたい</li>
-          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>鑑定士になりたいわけじゃないけど<br class="sp-br">自分の星はちゃんと知りたい</li>
+          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>ビジネスを始めたいけど<br class="sp-br">何を売れるのかまだ分からない</li>
+          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>今のサービス、もう少し値段を上げたい</li>
+          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>単発のサービスから<br class="sp-br">継続で届けられる商品を作りたい</li>
+          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>自分らしいやり方で<br class="sp-br">もっと世の中に見つかっていく</li>
+          <li style="padding: 16px 4px 16px calc(4px + 1em); text-indent: -1em; border-bottom: 1px solid rgba(242,238,230,0.28)"><span style="color: #D9BF86">・</span>2027年はどの星を<br class="sp-br">仕事に活かすと面白いか知りたい</li>
       </ul>
-      <p style="margin: 0; font-size: 15px; line-height: 2.2; text-align: center">今のビジネスに悩んでいる方も<br>特に悩みはないけれど<br><span style="font-family: 'Klee One', serif; font-weight: 600; font-size: 20px">もっと面白いことがしたい方も<br>大歓迎！</span></p>
+      <p style="margin: 0; font-size: 15px; line-height: 2.2; text-align: center">今のビジネスに悩んでいる方も<br>まだ何を始めるか決まっていない方も<span style="display: block; margin-top: 24px; font-family: 'Klee One', serif; font-weight: 600; font-size: 20px">もっと面白いことがしたい方も<br>大歓迎！</span></p>
     </div>
   </section>
 
